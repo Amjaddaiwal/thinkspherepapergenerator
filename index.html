@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ThinkSphere Academy Daiwal – Advanced Question Paper Generator</title>
+    <meta name="description"
+        content="Professional exam paper generator by ThinkSphere Academy Daiwal. Create, preview and download A4 board-style question papers for Class 10, 11 & 12." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════ HEADER ═══════════════════════ -->
+    <header class="site-header">
+        <div class="header-inner">
+
+            <!-- Pakistani Flag (animated) -->
+            <div class="flag-wrap" id="flag-wrap">
+                <!-- Accurate SVG Pakistani National Flag -->
+                <svg class="flag-svg" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" role="img"
+                    aria-label="Flag of Pakistan">
+                    <!-- White stripe (1/4 width) -->
+                    <rect width="225" height="600" fill="#fff" />
+                    <!-- Green field -->
+                    <rect x="225" width="675" height="600" fill="#01411C" />
+                    <!-- Crescent: white disc minus offset disc = crescent shape -->
+                    <circle cx="510" cy="300" r="175" fill="white" />
+                    <circle cx="570" cy="270" r="155" fill="#01411C" />
+                    <!-- 5-pointed star (rotated -15°, centred near crescent opening) -->
+                    <polygon points="678,270 693,318 739,318 701,345 715,393 678,366 641,393 655,345 617,318 663,318"
+                        fill="white" transform="rotate(-15, 678, 330)" />
+                </svg>
+                <span class="flag-label">🇵🇰 Pakistan</span>
+            </div>
+        </div>
+
+        <!-- Academy Name -->
+        <div class="academy-center">
+            <h1 class="academy-name">ThinkSphere Academy Daiwal</h1>
+            <p class="academy-tagline">Advanced Question Paper Generator System</p>
+            <div class="slogan-slide-wrap">
+                <div class="slogan-slide">
+                    <span class="slogan-star">✦</span>
+                    Learn with Mr. Amjad
+                    <span class="slogan-star">✦</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right badge -->
+        <div class="header-right">
+            <div class="owner-card">
+                <span class="owner-label">Principal</span>
+                <span class="owner-name">Amjad Hussain</span>
+                <div class="owner-quals">
+                    <span class="qual-tag">MA English</span>
+                    <span class="qual-tag">MA History</span>
+                    <span class="qual-tag">MA Spl. Edu</span>
+                    <span class="qual-tag">B.Ed</span>
+                </div>
+                <span class="owner-exp">🏅 25 Yrs Teaching · 7 Yrs DTE · Pedagogy Expert</span>
+            </div>
+        </div>
+
+        <!-- News Ticker -->
+        <div class="ticker-wrap">
+            <span class="ticker-badge">📢 LATEST</span>
+            <div class="ticker-content">
+                <span class="ticker-text">
+                    Welcome to ThinkSphere Academy Daiwal — Pakistan's Premier Digital Exam System &nbsp;|&nbsp;
+                    Create Professional Board-Style Question Papers in Seconds &nbsp;|&nbsp;
+                    Serving Class 10 · 11 · 12 Students &nbsp;|&nbsp;
+                    Principal: Amjad Hussain — MA English · MA History · MA Special Education · B.Ed &nbsp;|&nbsp;
+                    🏅 25 Years Teaching Experience · 7 Years District Teacher Educator · Pedagogy Expert District
+                    Khushab &nbsp;|&nbsp;
+                    Contact: 0300-6008949 &nbsp;|&nbsp;
+                    📋 Generate, Preview &amp; Download A4 Ready Papers &nbsp;|&nbsp;
+                    Visit:
+                    <a href="https://bisep.com.pk" target="_blank" rel="noopener" class="ticker-link">
+                        📘 BISE Sargodha Official Website
+                    </a>
+                    &nbsp;|&nbsp; ThinkSphere Academy — Excellence in Education &nbsp;|&nbsp;
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════ PRINCIPAL PROFILE BANNER ═══════════════════════ -->
+    <section class="principal-banner" id="principalProfile" aria-label="Principal Profile">
+        <div class="principal-banner-inner">
+
+            <!-- Avatar / Icon -->
+            <div class="principal-avatar" aria-hidden="true">
+                <span class="avatar-icon">👨‍🏫</span>
+            </div>
+
+            <!-- Info Block -->
+            <div class="principal-info">
+                <div class="principal-title-row">
+                    <span class="principal-role-badge">Principal</span>
+                    <h2 class="principal-fullname">Amjad Hussain</h2>
+                    <span class="principal-district">📍 District Khushab</span>
+                </div>
+
+                <!-- Qualifications -->
+                <div class="profile-sub-heading">Academic Qualifications</div>
+                <div class="qual-chips">
+                    <div class="qual-chip"><span class="chip-icon">🎓</span> MA English</div>
+                    <div class="qual-chip"><span class="chip-icon">🎓</span> MA History</div>
+                    <div class="qual-chip"><span class="chip-icon">🎓</span> MA Special Education</div>
+                    <div class="qual-chip"><span class="chip-icon">🎓</span> B.Ed (Bachelor of Education)</div>
+                </div>
+
+                <!-- Experience -->
+                <div class="profile-sub-heading" style="margin-top:14px;">Professional Experience</div>
+                <div class="exp-cards">
+                    <div class="exp-card">
+                        <div class="exp-num">25<span>+</span></div>
+                        <div class="exp-label">Years Teaching<br />Experience</div>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-num">7<span>+</span></div>
+                        <div class="exp-label">Years as District<br />Teacher Educator</div>
+                    </div>
+                    <div class="exp-card exp-card--wide">
+                        <div class="exp-badge-icon">🏆</div>
+                        <div class="exp-label"><strong>Pedagogy Expert</strong><br />District Khushab</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ HOW IT WORKS ═══════════════════════ -->
+    <section class="hiw-section" aria-label="How It Works">
+        <div class="hiw-inner">
+            <div class="hiw-heading-row">
+                <span class="hiw-pill">✨ Simple &amp; Fast</span>
+                <h2 class="hiw-title">How It Works</h2>
+                <p class="hiw-sub">Create a professional exam paper in 3 easy steps</p>
+            </div>
+            <div class="hiw-steps">
+                <div class="hiw-step">
+                    <div class="hiw-step-num">01</div>
+                    <div class="hiw-step-icon">📚</div>
+                    <h3>Select Class &amp; Subject</h3>
+                    <p>Choose from Class 10, 11 or 12 and pick your subject — English, Mathematics, Urdu, Physics,
+                        Chemistry or Computer.</p>
+                </div>
+                <div class="hiw-connector" aria-hidden="true">→</div>
+                <div class="hiw-step">
+                    <div class="hiw-step-num">02</div>
+                    <div class="hiw-step-icon">✍️</div>
+                    <h3>Add Your Questions</h3>
+                    <p>Enter MCQs with 4 options, short questions, and long questions. Adjust marks per section
+                        dynamically.</p>
+                </div>
+                <div class="hiw-connector" aria-hidden="true">→</div>
+                <div class="hiw-step">
+                    <div class="hiw-step-num">03</div>
+                    <div class="hiw-step-icon">🖨️</div>
+                    <h3>Preview &amp; Download</h3>
+                    <p>See a live A4 board-style preview instantly. Click Download to print or save as PDF — exam-ready
+                        in seconds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ FEATURES STRIP ═══════════════════════ -->
+    <section class="features-strip" aria-label="Features">
+        <div class="features-inner">
+            <h2 class="features-title">Why ThinkSphere Academy?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="fc-icon">🎯</div>
+                    <h4>Board-Style Format</h4>
+                    <p>Papers follow official Punjab Board layout — professional, print-ready A4 format every time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="fc-icon">⚡</div>
+                    <h4>Instant Live Preview</h4>
+                    <p>No page refresh needed — your paper preview updates in real-time as you type questions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="fc-icon">📐</div>
+                    <h4>Flexible Sections</h4>
+                    <p>Add or remove MCQs, short questions, and long questions freely. Full control over marks.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="fc-icon">📱</div>
+                    <h4>Fully Responsive</h4>
+                    <p>Works beautifully on any device — mobile, tablet, or desktop — without losing quality.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="fc-icon">🖨️</div>
+                    <h4>One-Click Download</h4>
+                    <p>Print directly or save as PDF with a single click. No extra software or apps required.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="fc-icon">🔒</div>
+                    <h4>Works Offline</h4>
+                    <p>100% browser-based — your questions stay private. No data is uploaded to any server.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════ MAIN ═══════════════════════ -->
+    <main class="main-content">
+
+        <!-- Class Tabs -->
+        <section class="class-section">
+            <div class="section-label">Select Class</div>
+            <div class="class-tabs" id="classTabs">
+                <button class="class-tab active" data-class="10" id="tab-class-10">Class 10</button>
+                <button class="class-tab" data-class="11" id="tab-class-11">Class 11</button>
+                <button class="class-tab" data-class="12" id="tab-class-12">Class 12</button>
+            </div>
+        </section>
+
+        <!-- Subject Tabs -->
+        <section class="subject-section">
+            <div class="section-label">Select Subject</div>
+            <div class="subject-tabs" id="subjectTabs">
+                <button class="subject-tab active" data-subject="English" id="tab-English">📖 English</button>
+                <button class="subject-tab" data-subject="Mathematics" id="tab-Mathematics">📐 Mathematics</button>
+                <button class="subject-tab" data-subject="Urdu" id="tab-Urdu">📝 Urdu</button>
+                <button class="subject-tab" data-subject="Physics" id="tab-Physics">⚛️ Physics</button>
+                <button class="subject-tab" data-subject="Chemistry" id="tab-Chemistry">🧪 Chemistry</button>
+                <button class="subject-tab" data-subject="Computer" id="tab-Computer">💻 Computer</button>
+            </div>
+        </section>
+
+        <!-- Paper Generator Workspace -->
+        <section class="workspace">
+            <div class="workspace-grid">
+
+                <!-- LEFT: Form Panel -->
+                <div class="form-panel">
+
+                    <!-- Paper Meta -->
+                    <div class="card meta-card">
+                        <div class="card-header">
+                            <span class="card-icon">📄</span>
+                            <h2>Paper Information</h2>
+                        </div>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="paperTitle">Paper Title</label>
+                                <input type="text" id="paperTitle" placeholder="e.g. Annual Examination 2026" />
+                            </div>
+                            <div class="form-group">
+                                <label for="paperDate">Date</label>
+                                <input type="date" id="paperDate" />
+                            </div>
+                            <div class="form-group">
+                                <label for="paperTime">Time Allowed</label>
+                                <input type="text" id="paperTime" placeholder="e.g. 3 Hours" />
+                            </div>
+                            <div class="form-group">
+                                <label for="paperMarks">Total Marks</label>
+                                <input type="number" id="paperMarks" placeholder="e.g. 75" min="1" />
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="paperInstructions">General Instructions</label>
+                                <textarea id="paperInstructions" rows="2"
+                                    placeholder="e.g. Attempt all parts of a question together. Write neatly."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 1: MCQs -->
+                    <div class="card section-card" id="mcqSection">
+                        <div class="card-header">
+                            <span class="card-icon">🔵</span>
+                            <h2>Section I — Objective (MCQs)</h2>
+                            <span class="section-marks-badge">Marks: <input type="number" class="inline-marks"
+                                    id="mcqMarks" value="15" min="0" /></span>
+                        </div>
+                        <p class="section-hint">Each MCQ has 4 options. Mark the correct answer (★).</p>
+
+                        <div id="mcqList" class="question-list"></div>
+
+                        <button class="btn-add" id="addMcqBtn" onclick="addMCQ()">
+                            <span>＋</span> Add MCQ
+                        </button>
+                    </div>
+
+                    <!-- SECTION 2: Short Questions -->
+                    <div class="card section-card" id="shortSection">
+                        <div class="card-header">
+                            <span class="card-icon">🟡</span>
+                            <h2>Section II — Short Questions</h2>
+                            <span class="section-marks-badge">Marks: <input type="number" class="inline-marks"
+                                    id="shortMarks" value="24" min="0" /></span>
+                        </div>
+                        <p class="section-hint">Add short answer questions below.</p>
+
+                        <div id="shortList" class="question-list"></div>
+
+                        <button class="btn-add" id="addShortBtn" onclick="addShortQ()">
+                            <span>＋</span> Add Short Question
+                        </button>
+                    </div>
+
+                    <!-- SECTION 3: Long Questions -->
+                    <div class="card section-card" id="longSection">
+                        <div class="card-header">
+                            <span class="card-icon">🔴</span>
+                            <h2>Section III — Long Questions</h2>
+                            <span class="section-marks-badge">Marks: <input type="number" class="inline-marks"
+                                    id="longMarks" value="36" min="0" /></span>
+                        </div>
+                        <p class="section-hint">Add detailed/essay-type questions below.</p>
+
+                        <div id="longList" class="question-list"></div>
+
+                        <button class="btn-add" id="addLongBtn" onclick="addLongQ()">
+                            <span>＋</span> Add Long Question
+                        </button>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-bar">
+                        <button class="btn-reset" onclick="resetAll()" id="resetBtn">🔄 Reset / Regenerate</button>
+                        <button class="btn-preview-trigger" onclick="generatePreview()" id="previewTriggerBtn">👁️
+                            Preview Paper</button>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT: Preview Panel -->
+                <div class="preview-panel" id="previewPanel">
+                    <div class="preview-header-bar">
+                        <div class="preview-title-area">
+                            <span class="preview-icon">👁️</span>
+                            <span class="preview-heading">Live Paper Preview</span>
+                            <span class="live-badge">LIVE</span>
+                        </div>
+                        <button class="btn-download" onclick="downloadPaper()" id="downloadBtn">
+                            ⬇️ Download Paper
+                        </button>
+                    </div>
+
+                    <!-- A4 Preview -->
+                    <div class="a4-wrapper" id="a4Wrapper">
+                        <div class="a4-page" id="a4Page">
+                            <div class="paper-placeholder">
+                                <div class="placeholder-icon">📄</div>
+                                <p>Fill in the form and click <strong>Preview Paper</strong> to see your exam paper
+                                    here.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <h3>ThinkSphere Academy Daiwal</h3>
+                <p>Excellence in Education • Empowering Minds</p>
+                <p style="margin-top:10px;font-size:.78rem;color:rgba(255,255,255,.45);">Daiwal, District Khushab,
+                    Punjab, Pakistan</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Principal</h4>
+                <div class="contact-item">
+                    <span class="contact-icon">👤</span>
+                    <span><strong>Amjad Hussain</strong></span>
+                </div>
+                <div class="contact-item"
+                    style="padding-left:28px;flex-direction:column;align-items:flex-start;gap:3px;">
+                    <span style="font-size:.76rem;color:rgba(255,255,255,.5);">MA English &nbsp;·&nbsp; MA
+                        History</span>
+                    <span style="font-size:.76rem;color:rgba(255,255,255,.5);">MA Special Education &nbsp;·&nbsp;
+                        B.Ed</span>
+                    <span style="font-size:.76rem;color:rgba(255,255,255,.5);">🏅 25 Yrs Teaching · 7 Yrs DTE · Pedagogy
+                        Expert</span>
+                </div>
+                <div class="contact-item" style="margin-top:6px;">
+                    <span class="contact-icon">📱</span>
+                    <a href="https://wa.me/923006008949" target="_blank" rel="noopener">0300-6008949 (WhatsApp)</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <a href="mailto:moiz3560@gmail.com">moiz3560@gmail.com</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="https://bisep.com.pk" target="_blank" rel="noopener">📘 BISE Sargodha</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ThinkSphere Academy Daiwal. All rights reserved. | Developed for Educational Excellence</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
